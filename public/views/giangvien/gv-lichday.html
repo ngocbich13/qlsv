@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Lịch giảng dạy</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+<header class="main-header">
+    <div class="brand"><i class="fas fa-calendar-alt"></i> LỊCH GIẢNG DẠY</div>
+    <div class="user-info">
+        Xin chào: <span id="header-gv-name">GV</span>
+        <button class="btn-logout">Đăng xuất</button>
+    </div>
+</header>
+
+<div class="body-wrapper">
+
+<nav class="sidebar">
+    <ul class="sidebar-menu">
+        <li><a href="/giangvien"><i class="fas fa-home"></i> Trang chủ</a></li>
+        <li><a href="/giangvien/lophocphan"><i class="fas fa-layer-group"></i> Lớp học phần</a></li>
+        <li><a class="active" href="/giangvien/lichday"><i class="fas fa-calendar-alt"></i> Lịch giảng</a></li>
+        <li><a href="/giangvien/nhatky"><i class="fas fa-history"></i> Nhật ký</a></li>
+    </ul>
+</nav>
+
+<main class="main-content">
+
+    <h2 class="page-title">Lịch giảng dạy</h2>
+
+    <!-- Filter -->
+    <div class="info-card" style="background:white; padding:20px;">
+        <div class="form-group">
+            <label>Năm học:</label>
+            <select id="lich-hocky" class="form-control" style="max-width:250px;">
+                <option value="">-- Tất cả --</option>
+                <option value="2021HK01">2021</option>
+                <option value="2021HK02">2022</option>
+                <option value="2022HK01">2023</option>
+                <option value="2022HK02">2024</option>
+            </select>
+            <label>Học kỳ:</label>
+            <select id="lich-hocky" class="form-control" style="max-width:250px;">
+                <option value="">-- Tất cả --</option>
+                <option value="2021HK01">HK01</option>
+                <option value="2021HK02">HK02</option>
+                <option value="2022HK01">HK03</option>                
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Thứ:</label>
+            <select id="lich-thu" class="form-control" style="max-width:250px;">
+                <option value="">-- Tất cả --</option>
+                <option value="2">Thứ 2</option>
+                <option value="3">Thứ 3</option>
+                <option value="4">Thứ 4</option>
+                <option value="5">Thứ 5</option>
+                <option value="6">Thứ 6</option>
+                <option value="7">Thứ 7</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Lịch dạy -->
+    <div class="table-container" style="margin-top:20px;">
+        <table class="data-table">
+            <thead>
+            <tr>
+                <th>Thứ</th>
+                <th>Tiết</th>
+                <th>Mã LHP</th>
+                <th>Môn học</th>
+                <th>Phòng</th>                
+            </tr>
+            </thead>
+            <tbody id="lich-table">
+                <tr><td colspan="6" style="text-align:center;">Đang tải...</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+</main>
+
+</div>
+
+</div>
+
+<script src="../../js/gv.js"></script>
+</body>
+</html>

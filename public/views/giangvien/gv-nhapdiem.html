@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Nhập điểm</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="portal-body">
+
+<div class="portal-shell">
+
+    <!-- BANNER -->
+    <header class="portal-banner">
+        <div class="portal-banner-left">
+            <div class="portal-logo-circle"><i class="fas fa-pen"></i></div>
+            <div class="portal-banner-text">
+                <div class="portal-univ-name">NHẬP ĐIỂM</div>
+                <div class="portal-univ-sub">GIẢNG VIÊN</div>
+            </div>
+        </div>
+
+        <div class="portal-banner-right">
+            <span>Xin chào: <strong id="header-gv-name">GV</strong></span>
+            <button class="btn-logout">Đăng xuất</button>
+        </div>
+    </header>
+
+    <div class="portal-container">
+
+        <div class="portal-top-strip">
+            <span class="portal-top-strip-title"><i class="fas fa-pen"></i> Nhập điểm lớp học phần</span>
+        </div>
+
+        <div class="portal-main">
+
+            <!-- SIDEBAR -->
+            <aside class="portal-sidebar">
+                <div class="portal-sidebar-header"><i class="fas fa-th-large"></i> Chức năng</div>
+                <ul class="portal-menu">
+                    <li><a href="/giangvien"><i class="fas fa-home"></i> Trang chủ</a></li>
+                    <li><a class="active" href="/giangvien/lophocphan"><i class="fas fa-layer-group"></i> Lớp học phần</a></li>
+                    <li><a href="/giangvien/lichday"><i class="fas fa-calendar-alt"></i> Lịch giảng dạy</a></li>
+                    <li><a href="/giangvien/nhatky"><i class="fas fa-history"></i> Nhật ký</a></li>
+                </ul>
+            </aside>
+
+            <!-- CONTENT -->
+            <section class="portal-content">
+
+                <!-- LHP Info -->
+                <div class="portal-panel">
+                    <div class="portal-panel-header"><i class="fas fa-info-circle"></i> Thông tin lớp học phần</div>
+                    <div class="portal-panel-body">
+                        <p><strong>Mã LHP:</strong> <span id="detail-malhp">--</span></p>
+                        <p><strong>Môn học:</strong> <span id="detail-tenmh">--</span></p>
+                        <p><strong>Số tín chỉ:</strong> <span id="detail-sotc">--</span></p>
+                        <p><strong>Học kỳ:</strong> <span id="detail-hocky">--</span></p>
+                        <p><strong>Giảng viên phụ trách:</strong> <span id="detail-gv">--</span></p>
+                        <p><strong>Sĩ số:</strong> <span id="detail-siso">--</span></p>
+                    </div>
+                </div>
+
+                <!-- Ratio -->
+                <div class="portal-panel">
+                    <div class="portal-panel-header"><i class="fas fa-percentage"></i> Tỷ lệ điểm</div>
+                    <div class="portal-panel-body" style="display:flex; gap:30px;">
+
+                        <div>
+                            <label>Tỷ lệ QT (%)</label>
+                            <input id="diem-tyle-qt" type="number" min="0" max="100" class="form-control">
+                        </div>
+
+                        <div>
+                            <label>Tỷ lệ CK (%)</label>
+                            <input id="diem-tyle-ck" type="number" min="0" max="100" class="form-control">
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- TABLE -->
+                <div class="portal-panel">
+                    <div class="portal-panel-header"><i class="fas fa-list"></i> Nhập điểm</div>
+
+                    <div class="portal-panel-body">
+                        <table class="modern-table">
+                            <thead>
+                                <tr>
+                                    <th>STT</th>
+                                    <th>Mã SV</th>
+                                    <th>Họ tên</th>
+                                    <th>Điểm QT</th>
+                                    <th>Điểm CK</th>
+                                    <th>Điểm TK</th>
+                                    <th>Chữ</th>
+                                    <th>GPA</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="bangdiem-tbody">
+                                <tr><td colspan="8" style="text-align:center;">Đang tải...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- SAVE BTN -->
+                <button id="btn-save-all" class="btn-primary">Lưu</button>
+
+            </section>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../../js/gv.js"></script>
+</body>
+</html>
